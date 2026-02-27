@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INEXA — Inteligencia Artificial para impulsar el talento iqueño</title>
+  <meta name="description" content="INEXA es un asistente inteligente que conecta a ciudadanos y turistas con emprendimientos gastronómicos emergentes en Ica, Perú. IA conversacional para descubrir el verdadero sabor de Ica.">
+  <meta name="keywords" content="INEXA, IA, Ica, emprendimientos, gastronomía, turismo, inteligencia artificial, Perú">
+  <meta name="author" content="INEXA Team — UNICA">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="INEXA — IA para impulsar el talento iqueño">
+  <meta property="og:description" content="Asistente inteligente que conecta a turistas y ciudadanos con la gastronomía emergente de Ica.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="assets/logo.png" alt="INEXA Logo">
+        <span>INEXA</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#features">Características</a></li>
+        <li><a href="#how-it-works">Cómo Funciona</a></li>
+        <li><a href="#team">Equipo</a></li>
+        <li><a href="#cta" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.88rem;">Contáctanos</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          Participando en Crece 3G 🚀
+        </div>
+        <h1>
+          <span class="accent">Inteligencia Artificial</span> para descubrir el verdadero sabor de
+          <span class="text-gradient">Ica</span>
+        </h1>
+        <p class="hero-desc">
+          INEXA es tu asistente inteligente que rompe la burbuja de los mismos lugares de siempre. 
+          Conectamos ciudadanos y turistas con emprendimientos gastronómicos emergentes que merecen brillar.
+        </p>
+        <p class="typing-text" style="color: var(--accent); font-weight: 600; margin-bottom: 32px; min-height: 28px; font-size: 1.05rem;"></p>
+        <div class="hero-ctas">
+          <a href="#about" class="btn btn-primary">
+            Descubre Más
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#how-it-works" class="btn btn-outline">¿Cómo Funciona?</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-logo-wrapper">
+          <div class="logo-ring logo-ring-1"><span class="ring-dot"></span></div>
+          <div class="logo-ring logo-ring-2"><span class="ring-dot"></span></div>
+          <div class="logo-ring logo-ring-3"></div>
+          <img src="assets/logo.png" alt="INEXA Logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-subtitle">¿Qué es INEXA?</span>
+          <h2 class="section-title">El motor de búsqueda inteligente para<br> <span class="text-gradient">la gastronomía iqueña</span></h2>
+          <p>
+            INEXA nació de la visión de estudiantes de Ingeniería de Sistemas de la UNICA, 
+            con el firme propósito de transformar el panorama comercial y turístico de nuestra región.
+          </p>
+          <p>
+            A través de una IA conversacional, conectamos a ciudadanos y turistas con 
+            emprendimientos gastronómicos emergentes que suelen ser invisibles en las plataformas globales. 
+            Queremos poner el verdadero sabor de Ica en el mapa del mundo.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <div class="stat-number" data-target="100" data-suffix="+">0</div>
+              <div class="stat-label">Negocios Locales</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" data-target="4">0</div>
+              <div class="stat-label">Fundadores</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" data-target="1">0</div>
+              <div class="stat-label">Visión</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal reveal-delay-2">
+          <div class="about-card-stack">
+            <div class="chat-bubble user">
+              <div class="chat-label">Tú</div>
+              <p>¿Dónde puedo comer un buen plato de carapulcra en Ica?</p>
+            </div>
+            <div class="chat-bubble bot">
+              <div class="chat-label">INEXA IA</div>
+              <p>¡Gran elección! 🤩 Te recomiendo <strong>"La Sazón de Mamá Rosa"</strong>, un emprendimiento familiar en el centro de Ica. 
+              Su carapulcra con sopa seca es espectacular. Además, acaba de abrir un segundo salón. ¿Te muestro cómo llegar?</p>
+            </div>
+            <div class="chat-bubble user">
+              <div class="chat-label">Tú</div>
+              <p>¡Sí, por favor! ¿Tienen algo vegetariano?</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Características</span>
+        <h2 class="section-title">¿Por qué <span class="text-gradient">INEXA</span> es diferente?</h2>
+        <p class="section-desc">Combinamos inteligencia artificial avanzada con un profundo conocimiento local para ofrecerte la mejor experiencia.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">🤖</div>
+          <h3>IA Conversacional</h3>
+          <p>Pregunta en lenguaje natural y recibe recomendaciones personalizadas como si hablaras con un amigo local.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">🔍</div>
+          <h3>Descubrimiento Real</h3>
+          <p>Rompemos la burbuja de los mismos lugares de siempre. Descubre emprendimientos emergentes que no aparecen en Google.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">📍</div>
+          <h3>100% Local</h3>
+          <p>Conocemos Ica como la palma de nuestra mano. Cada recomendación está respaldada por conocimiento real de la región.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">⭐</div>
+          <h3>Emprendimientos Visibles</h3>
+          <p>Damos visibilidad a los negocios que más lo merecen, ayudando a que nuevos emprendedores iqueños brillen.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">🌮</div>
+          <h3>Enfoque Gastronómico</h3>
+          <p>Especializados en gastronomía regional: desde carapulcra hasta tejas, te guiamos al mejor sabor de Ica.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">🚀</div>
+          <h3>Innovación Peruana</h3>
+          <p>Desarrollado por talento iqueño de la UNICA, con tecnología de punta y pasión por nuestra región.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Así de Simple</span>
+        <h2 class="section-title">¿Cómo funciona <span class="text-gradient">INEXA</span>?</h2>
+        <p class="section-desc">Tres pasos para descubrir el verdadero sabor de Ica.</p>
+      </div>
+      <div class="steps-container">
+        <div class="step reveal reveal-delay-1">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <div class="step-icon">💬</div>
+            <h3>Pregunta</h3>
+            <p>Dile a INEXA qué tipo de comida buscas, tu presupuesto o cualquier preferencia. Habla como lo harías con un amigo.</p>
+          </div>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <div class="step-icon">🧠</div>
+            <h3>Analiza</h3>
+            <p>Nuestra IA procesa tu solicitud y busca entre decenas de emprendimientos locales la mejor opción para ti.</p>
+          </div>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <div class="step-icon">🎯</div>
+            <h3>Descubre</h3>
+            <p>Recibe recomendaciones personalizadas con ubicación, horarios y lo que hace especial a cada lugar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TEAM ========== -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Nuestro Equipo</span>
+        <h2 class="section-title">Las mentes detrás de <span class="text-gradient">INEXA</span></h2>
+        <p class="section-desc">Estudiantes de Ingeniería de Sistemas de la UNICA, apasionados por la innovación y el desarrollo de nuestra región.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">L</div>
+          <h3>Leonardo</h3>
+          <p class="team-role">Co-Fundador</p>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">J</div>
+          <h3>Julio</h3>
+          <p class="team-role">Co-Fundador</p>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-avatar">G</div>
+          <h3>Gustavo</h3>
+          <p class="team-role">Co-Fundador</p>
+        </div>
+        <div class="team-card reveal reveal-delay-4">
+          <div class="team-avatar">V</div>
+          <h3>Vekin</h3>
+          <p class="team-role">Co-Fundador</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-box reveal">
+        <span class="section-subtitle">Únete al Movimiento</span>
+        <h2>Ayúdanos a poner a <span class="text-gradient">Ica</span> en el mapa del mundo</h2>
+        <p>INEXA está en la etapa de selección de <strong>Crece 3G</strong>. Tu apoyo nos acerca a convertir esta idea en la herramienta que impulse los emprendimientos gastronómicos de nuestra región.</p>
+        <a href="mailto:contacto@inexa.pe" class="btn btn-primary">
+          Contáctanos
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <div class="cta-badge">
+          🇵🇪 Hecho con ❤️ en Ica, Perú
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="INEXA">
+        <span>INEXA</span>
+      </div>
+      <p class="footer-text">© 2026 INEXA. Todos los derechos reservados. Proyecto UNICA.</p>
+      <div class="footer-links">
+        <a href="#about">Nosotros</a>
+        <a href="#features">Características</a>
+        <a href="#team">Equipo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
